@@ -1,5 +1,4 @@
-Welcome to the InsightOn-wiki wiki!
-a> 이 페이지는 Notion(AIOT-Team3-InsightON)에서 정리해 옮긴 내용입니다. 최신 원본은 Notion에서 확인하세요. (일회성 정리 — 자동 동기화 아님)
+> 이 페이지는 Notion(AIOT-Team3-InsightON)에서 정리해 옮긴 내용입니다. 최신 원본은 Notion에서 확인하세요. (일회성 정리 — 자동 동기화 아님)
 
 # InsightOn
 
@@ -114,7 +113,7 @@ MSA(5개 마이크로서비스) 구조로, 서비스 간 물리 DB는 완전히 
 | Rule Engine | 워크플로우 저장, 실시간 SpEL 조건 평가 | 독립 PostgreSQL |
 | AI/분석 | 정각 통계 결산, 실시간 제어 제안, LLM 리포트 | 독립 PostgreSQL |
 
-> 원본 Notion 문서의 전체 플로우 차트·아키텍처 다이어그램(Mermaid)은 위키 편집기 타이핑 특수문자 이슈로 생략했습니다. 최신 다이어그램은 Notion 원본에서 확인하세요.
+> 원본 Notion 문서의 전체 플로우 차트·아키텍처 다이어그램(Mermaid)은 이 위키 문서에서는 생략했습니다. 최신 다이어그램은 Notion 원본에서 확인하세요.
 
 ## 🛠️ 기술 스택
 
